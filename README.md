@@ -1,0 +1,1 @@
+Simon Berkata merupakan program sederhana yang merupakan pengembangan (improvement) dari pemaparan Pak Sandhika Galih pada link channel YouTube beliau berikut ini: https://youtu.be/3q1Z_zzqrwg?si=HES2X05UCnHbGNCA. Pemaparan tersebut menjelaskan tentang computational thinking dengan studi kasus sebuah permainan edukatif "Simon Says".
