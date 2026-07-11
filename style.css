@@ -1,0 +1,395 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.page-layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.left-panel,
+.right-panel {
+    width: 50%;
+    min-height: 100vh;
+}
+
+.left-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    border-right: 1px solid #cccccc;
+}
+
+.left-panel h1 {
+    margin: 0;
+}
+
+.right-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 3rem;
+}
+
+.question {
+    width: 100%;
+    max-width: 32rem;
+}
+
+.question h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.question p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+h1 {
+    position: absolute;
+    top: 1rem;
+    margin: 0;
+}
+
+.container {
+    width: 20rem;
+    height: 20rem;
+    border: 2px solid black;
+    display: grid;
+}
+
+.wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    transition: 1s;
+}
+
+.box {
+    width: 50%;
+    height: 50%;
+    border: 2px solid black;
+}
+
+.box1 {
+    background-color: yellow;
+    border-right-width: 0.0625rem;
+    border-bottom-width: 0.0625rem;
+}
+
+.box2 {
+    background-color: blue;
+    border-left-width: 0.0625rem;
+    border-bottom-width: 0.0625rem;
+}
+
+.box3 {
+    background-color: red;
+    border-top-width: 0.0625rem;
+    border-right-width: 0.0625rem;
+}
+
+.box4 {
+    background-color: green;
+    border-top-width: 0.0625rem;
+    border-left-width: 0.0625rem;
+}
+
+.container, .wrapper, #btn {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+#btn {
+    width: 4rem;
+    height: 2rem;
+    padding: 0;
+    place-self: center;
+    background-color: brown;
+    border: 2px solid #5c2e00;
+    border-radius: 6px;
+    box-shadow: 0 4px 0 #4a2400, 0 6px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    z-index: 1;
+    transition:
+        background-color 0.2s ease,
+        box-shadow 0.1s ease,
+        transform 0.1s ease;
+}
+
+#btn:hover {
+    background-color: #5c2e00;
+}
+
+#btn:active {
+    transform: translateY(3px);
+    box-shadow:
+        0 1px 0 #4a2400,
+        0 2px 3px rgba(0, 0, 0, 0.25);
+}
+
+#btn:focus-visible {
+    outline: 3px solid rgba(92, 46, 0, 0.45);
+    outline-offset: 3px;
+}
+
+#btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+    transform: none;
+    box-shadow: none;
+}
+
+.container-2 {
+    width: 9rem;
+    height: 9rem;
+    border: 1px solid black;
+}
+
+.wrapper-2 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.box-2 {
+    width: 50%;
+    height: 50%;
+    background-color: white;
+    border: 1px solid black;
+}
+
+.color-options {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    overflow-x: auto;
+    padding: 0.5rem;
+}
+
+.color-options .box-2 {
+    width: 4.5rem;
+    height: 4.5rem;
+    flex: 0 0 4.5rem;
+    border: 1px solid black;
+}
+
+.biru {
+    background-color: blue;
+}
+
+.hijau {
+    background-color: green;
+}
+
+.merah {
+    background-color: red;
+}
+
+.kuning {
+    background-color: yellow;
+}
+
+.color-box {
+    cursor: grab;
+}
+
+.color-box:active {
+    cursor: grabbing;
+}
+
+.color-box.dragging {
+    opacity: 0.5;
+}
+
+.drop-zone {
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.drop-zone.drag-over {
+    transform: scale(0.94);
+    background-color: #eeeeee;
+}
+
+.return-zone {
+    min-height: 5rem;
+}
+
+.return-zone.drag-over {
+    outline: 2px dashed #666666;
+    outline-offset: 4px;
+}
+
+.color-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    width: 100%;
+}
+
+.color-options {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+}
+
+.hint {
+    margin: 0;
+    font-size: 0.7rem;
+    line-height: 1.3;
+    text-align: center;
+    color: #555555;
+}
+
+.evaluation {
+    min-width: 18rem;
+    max-width: 24rem;
+    padding: 0.85rem 1.25rem;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+
+    border: 2px solid transparent;
+    border-radius: 10px;
+
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.14);
+}
+
+.evaluation.show {
+    display: flex;
+    animation: showEvaluation 0.3s ease;
+}
+
+.evaluation.correct {
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #28a745;
+}
+
+.evaluation.incorrect {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #dc3545;
+}
+
+.evaluation-icon {
+    font-size: 1.3rem;
+}
+
+@keyframes showEvaluation {
+    from {
+        opacity: 0;
+        transform: translateY(-0.5rem) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+#coba {
+    display: none;
+    padding: 0.7rem 1.4rem;
+
+    color: white;
+    background-color: #2563eb;
+
+    border: 2px solid #1d4ed8;
+    border-radius: 8px;
+
+    font-size: 0.95rem;
+    font-weight: 700;
+
+    box-shadow:
+        0 4px 0 #1e40af,
+        0 6px 8px rgba(0, 0, 0, 0.2);
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.1s ease,
+        box-shadow 0.1s ease;
+}
+
+#coba.show {
+    display: inline-block;
+    animation: tampilCoba 0.35s ease;
+}
+
+#coba:hover {
+    background-color: #1d4ed8;
+}
+
+#coba:active {
+    transform: translateY(3px);
+    box-shadow:
+        0 1px 0 #1e40af,
+        0 2px 4px rgba(0, 0, 0, 0.18);
+}
+
+#coba:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+@keyframes tampilCoba {
+    from {
+        opacity: 0;
+        transform: translateY(-0.4rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.color-box.returning {
+    visibility: visible !important;
+    animation: kembaliKePilihan 0.6s ease;
+}
+
+@keyframes kembaliKePilihan {
+    from {
+        opacity: 0;
+        transform: scale(0.45) translateY(-2rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
